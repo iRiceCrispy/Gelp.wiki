@@ -26,7 +26,7 @@
 |   createdAt    | timestamp |       not null        |
 |   updatedAt    | timestamp |       not null        |
 
-`ownerId` references `Users.id`
+* `ownerId` references `Users.id`
 
 # Reviews
 
@@ -40,5 +40,5 @@
 |  createdAt  | timestamp |       not null        |
 |  updatedAt  | timestamp |       not null        |
 
-`userId` references `Users.id`
-`gameId` references `Games.id`
+* `userId` references `Users.id`
+* `gameId` references `Games.id`

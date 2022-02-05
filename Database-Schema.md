@@ -25,6 +25,7 @@
 | currentVersion |  varchar  |                       |
 |   createdAt    | timestamp |       not null        |
 |   updatedAt    | timestamp |       not null        |
+`ownerId` references `Users.id`
 
 # Reviews
 
@@ -37,3 +38,5 @@
 |   rating    |    int    |       not null        |
 |  createdAt  | timestamp |       not null        |
 |  updatedAt  | timestamp |       not null        |
+`userId` references `Users.id`
+`gameId` references `Games.id`

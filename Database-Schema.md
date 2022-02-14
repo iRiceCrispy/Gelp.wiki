@@ -13,20 +13,20 @@
 
 # Games
 
-|  column name   | datatype  |        details        |
-| :------------: | :-------: | :-------------------: |
-|       id       |    int    | not null, primary key |
-|    ownerId     |    int    |       not null        |
-|     title      |  varchar  |   not null, unique    |
-|  description   |   text    |       not null        |
-|      url       |  varchar  |                       |
-|    steamUrl    |  varchar  |                       |
-|  releaseDate   | timestamp |                       |
-| currentVersion |  varchar  |                       |
-|   createdAt    | timestamp |       not null        |
-|   updatedAt    | timestamp |       not null        |
+| column name  | datatype  |        details        |
+| :----------: | :-------: | :-------------------: |
+|      id      |    int    | not null, primary key |
+|   ownerId    |    int    |       not null        |
+|    title     |  varchar  |   not null, unique    |
+| description  |   text    |       not null        |
+|    image     |  varchar  |                       |
+|     url      |  varchar  |                       |
+| downloadLink |  varchar  |                       |
+| releaseDate  | timestamp |                       |
+|  createdAt   | timestamp |       not null        |
+|  updatedAt   | timestamp |       not null        |
 
-* `ownerId` references `Users.id`
+- `ownerId` references `Users.id`
 
 # Reviews
 
@@ -40,5 +40,5 @@
 |  createdAt  | timestamp |       not null        |
 |  updatedAt  | timestamp |       not null        |
 
-* `userId` references `Users.id`
-* `gameId` references `Games.id`
+- `userId` references `Users.id`
+- `gameId` references `Games.id`
